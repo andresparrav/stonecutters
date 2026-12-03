@@ -61,7 +61,7 @@
           <mxGeometry height="80" width="225" x="783" y="483" as="geometry" />
         </mxCell>
         <mxCell id="u" parent="1" style="aspect=fixed;html=1;image;verticalLabelPosition=bottom;verticalAlign=top;fontSize=10;image=img/lib/azure2/identity/Users.svg;" value="Usuario / Claude (cliente MCP)" vertex="1">
-          <mxGeometry height="48" width="48" x="109" y="198" as="geometry" />
+          <mxGeometry height="48" width="48" x="109" y="72" as="geometry" />
         </mxCell>
         <mxCell id="e" parent="1" style="aspect=fixed;html=1;image;verticalLabelPosition=bottom;verticalAlign=top;fontSize=10;image=img/lib/azure2/identity/Azure_Active_Directory.svg;" value="Entra ID&lt;br&gt;App Registration&lt;br&gt;roles Atleta / Entrenador" vertex="1">
           <mxGeometry height="48" width="48" x="109" y="378" as="geometry" />
@@ -121,11 +121,10 @@
           <mxGeometry height="125" width="185" x="1188" y="989.5" as="geometry" />
         </mxCell>
         <mxCell id="e1" edge="1" parent="1" source="u" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#0078D4;flowAnimation=1;flowAnimationType=ring;" target="g" value="HTTPS">
-          <mxGeometry relative="1" x="-0.7516" as="geometry">
+          <mxGeometry relative="1" x="-0.7523" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="292" y="222" />
-              <mxPoint x="292" y="262" />
+              <mxPoint x="133" y="262" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -139,7 +138,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" edge="1" parent="1" source="a" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#8E44AD;dashed=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;flowAnimationType=ring;startArrow=classic;startFill=1;flowAnimationDirection=alternate;flowAnimationDuration=1784;" target="e" value="JWT / OAuth MCP">
+        <mxCell id="e4" edge="1" parent="1" source="a" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#8E44AD;dashed=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;flowAnimationType=ring;startArrow=classic;startFill=1;flowAnimationDirection=alternate;flowAnimationDuration=2121;flowAnimationSize=10;" target="e" value="JWT / OAuth MCP">
           <mxGeometry relative="1" x="-0.0519" y="7" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
@@ -250,7 +249,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e22" edge="1" parent="1" source="eg" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#D83B01;flowAnimation=1;" target="l">
+        <mxCell id="e22" edge="1" parent="1" source="eg" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=default;flowAnimation=1;flowAnimationType=dot;flowAnimationSize=10;dashed=1;dashPattern=1 4;" target="l">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e23" edge="1" parent="1" source="k" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#7A7A7A;dashed=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="ai" value="trazas OTel">
@@ -289,11 +288,12 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="e28" edge="1" parent="1" source="n6" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#C00000;dashed=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;flowAnimation=1;" target="cfg" value="sincroniza">
-          <mxGeometry relative="1" x="0.1183" as="geometry">
+          <mxGeometry relative="1" x="0.3493" y="-27" as="geometry">
+            <mxPoint as="offset" />
             <Array as="points">
               <mxPoint x="839.3" y="639" />
-              <mxPoint x="742" y="639" />
-              <mxPoint x="742" y="1038" />
+              <mxPoint x="756" y="639" />
+              <mxPoint x="756" y="1038" />
             </Array>
           </mxGeometry>
         </mxCell>
