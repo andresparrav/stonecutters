@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Página-1" id="oELe32G2YmXgU-UIxSRO">
-    <mxGraphModel dx="1900" dy="1209" grid="1" gridSize="9" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1646" dy="1047" grid="1" gridSize="9" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -282,7 +282,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e27" edge="1" parent="1" source="gh" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#C00000;flowAnimation=1;" target="cfg" value="actualiza versión">
+        <mxCell id="e27" edge="1" parent="1" source="gh" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#C00000;flowAnimation=1;flowAnimationType=dot;flowAnimationDuration=4243;flowAnimationSize=10;" target="cfg" value="actualiza versión">
           <mxGeometry relative="1" x="-0.0667" y="12" as="geometry">
             <mxPoint x="1" as="offset" />
           </mxGeometry>
@@ -297,7 +297,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e29" edge="1" parent="1" source="ado" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#C00000;flowAnimation=1;flowAnimationDuration=354;" target="c1" value="terraform apply">
+        <mxCell id="e29" edge="1" parent="1" source="ado" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=light-dark(#3700CC, #4400ff);flowAnimation=1;flowAnimationDuration=3568;flowAnimationType=dot;fillColor=#6a00ff;dashed=1;dashPattern=8 8;" target="c1" value="terraform apply">
           <mxGeometry relative="1" x="-0.0031" as="geometry">
             <Array as="points">
               <mxPoint x="819.5" y="935" />
