@@ -273,7 +273,7 @@
         <mxCell id="e25" edge="1" parent="1" source="la" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#7A7A7A;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="mo">
           <mxGeometry relative="1" x="-0.0173" as="geometry" />
         </mxCell>
-        <mxCell id="e26" edge="1" parent="1" source="gh" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#C00000;entryX=1;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;flowAnimationType=ring;flowAnimationDuration=4243;dashed=1;" target="r" value="push (OIDC)">
+        <mxCell id="e26" edge="1" parent="1" source="gh" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=2;fontSize=9;strokeColor=#C00000;entryX=1;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;flowAnimationType=ring;flowAnimationDuration=6000;dashed=1;flowAnimationCount=5;" target="r" value="push (OIDC)">
           <mxGeometry relative="1" x="0.2075" as="geometry">
             <Array as="points">
               <mxPoint x="375.5" y="1107" />
